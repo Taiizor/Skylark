@@ -59,7 +59,7 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="WebMarkupMin.NUglify" Version="2.24.1" />
+        <PackageReference Include="WebMarkupMin.NUglify" Version="2.25.0" />
         <PackageReference Include="Newtonsoft.Json" Version="14.0.1-beta2" />
     </ItemGroup>
 
